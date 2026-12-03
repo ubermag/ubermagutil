@@ -12,11 +12,11 @@
 | Description | Badge |
 | --- | --- |
 | Tests | [![tests](https://github.com/ubermag/ubermagutil/actions/workflows/test.yml/badge.svg)](https://github.com/ubermag/ubermagutil/actions/workflows/test.yml) |
-| Linting | [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/ubermag/ubermagutil/master.svg)](https://results.pre-commit.ci/latest/github/ubermag/ubermagutil/master) |
+| Linting | [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/ubermag/ubermagutil/main.svg)](https://results.pre-commit.ci/latest/github/ubermag/ubermagutil/main) |
 |         | [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black) |
 | Releases | [![PyPI version](https://badge.fury.io/py/ubermagutil.svg)](https://badge.fury.io/py/ubermagutil) |
 |          | [![Anaconda-Server Badge](https://anaconda.org/conda-forge/ubermagutil/badges/version.svg)](https://anaconda.org/conda-forge/ubermagutil) |
-| Coverage | [![codecov](https://codecov.io/gh/ubermag/ubermagutil/branch/master/graph/badge.svg?token=hcK4fofmrL)](https://codecov.io/gh/ubermag/ubermagutil) |
+| Coverage | [![codecov](https://codecov.io/gh/ubermag/ubermagutil/branch/main/graph/badge.svg?token=hcK4fofmrL)](https://codecov.io/gh/ubermag/ubermagutil) |
 | Documentation | [![Documentation](https://img.shields.io/badge/Docs-ubermag.github.io-blue)](https://ubermag.github.io/documentation/ubermagutil.html) |
 | YouTube | [![YouTube](https://img.shields.io/badge/YouTube-ubermag-blue)](https://www.youtube.com/channel/UC7MSqVQSMFV42R1jAYmKGLg) |
 | Binder | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/ubermag/ubermagutil/latest?urlpath=lab/tree/docs) |
@@ -38,7 +38,7 @@
 - various convenience functions.
 
 
-It is available on Windows, MacOS, and Linux. It requires Python 3.8+.
+It is available on Windows, MacOS, and Linux. It requires Python 3.9+.
 
 ## Documentation
 
