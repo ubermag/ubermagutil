@@ -38,7 +38,7 @@
 - various convenience functions.
 
 
-It is available on Windows, MacOS, and Linux. It requires Python 3.9+.
+It is available on Windows, MacOS, and Linux. It requires Python 3.11+.
 
 ## Documentation
 

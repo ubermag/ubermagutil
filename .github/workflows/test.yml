@@ -29,7 +29,7 @@ jobs:
         environment: [default]
         include:
           - os: ubuntu-latest
-            environment: py39
+            environment: oldest
     steps:
     - name: Initialisation
       uses: actions/checkout@v7
@@ -39,7 +39,7 @@ jobs:
         environments: ${{ matrix.environment }}
     - name: Unit tests
       run: pixi run -e ${{ matrix.environment }} test-unit
-      if: matrix.os != 'ubuntu-latest' || matrix.environment == 'py39'
+      if: matrix.os != 'ubuntu-latest' || matrix.environment == 'oldest'
     - name: Unit tests with coverage
       run: pixi run -e ${{ matrix.environment }} test-coverage
       if: matrix.os == 'ubuntu-latest' && matrix.environment == 'default'
