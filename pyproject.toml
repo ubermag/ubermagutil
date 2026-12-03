@@ -136,6 +136,7 @@ python = "3.14.*"
 nbval = "*"
 pytest-cov = "*"
 pre-commit = "*"
+jupyterlab = "*"
 
 [tool.pixi.environments]
 default = ["py314", "dev"]
