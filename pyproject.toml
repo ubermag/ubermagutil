@@ -7,7 +7,7 @@ name = "ubermagutil"
 version = "0.64.0"
 description = "Utility package used across Ubermag."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 license = "BSD-3-Clause"
 license-files = ["LICENSE"]
 
@@ -126,12 +126,8 @@ micromagnetictests = { git = "https://github.com/ubermag/micromagnetictests.git"
 oommfc = { git = "https://github.com/ubermag/oommfc.git" }
 mag2exp = { git = "https://github.com/ubermag/mag2exp.git" }
 
-[tool.pixi.feature.py39.dependencies]
-python = "3.9.*"
-
-[tool.pixi.feature.py39.activation.env]
-# Overwrite PYTEST_ADDOPTS so warnings are not turned into errors on Python 3.9.
-PYTEST_ADDOPTS = "--color=yes -W default"
+[tool.pixi.feature.oldest.dependencies]
+python = "3.11.*"
 
 [tool.pixi.feature.py314.dependencies]
 python = "3.14.*"
@@ -143,7 +139,7 @@ pre-commit = "*"
 
 [tool.pixi.environments]
 default = ["py314", "dev"]
-py39 = ["py39", "dev"]
+oldest = ["oldest", "dev"]
 
 [tool.pixi.tasks]
 test = { depends-on = ["test-unit", "test-docs", "test-ipynb"] }
